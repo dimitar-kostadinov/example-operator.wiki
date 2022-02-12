@@ -5,3 +5,5 @@ Welcome to the example-operator wiki!
 * Test
 * A
 * List
+
+[TEST](/test)
