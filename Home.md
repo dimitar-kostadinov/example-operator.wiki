@@ -6,4 +6,4 @@ Welcome to the example-operator wiki!
 * A
 * List
 
-[TEST](/test)
+[TEST](Test)
